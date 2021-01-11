@@ -9,11 +9,11 @@ Creating your own Keyword Lists is very easy.
 ## Get started
 
 - Write every keyword in a row
-- When finished, export the file a as `{pytesseract-language-code}.csv` and with the encoding `utf-16`
+- When finished, export the file a as `{pytesseract-language-code}.csv` and with the encoding `utf-8`
 - Put the file in the `keywords` folder
 
 ## FAQ
 
-Q: Why I need `utf-16`-Encoding?
+Q: Why I need `utf-8`-Encoding?
 
 A: Because of special characters like `'ä'` wich are not present in the `ASCII` code
